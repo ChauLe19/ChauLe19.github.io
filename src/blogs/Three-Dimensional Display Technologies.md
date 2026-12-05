@@ -31,6 +31,10 @@ These are properties of the visual system itself:
 | **Binocular Disparity** | Each eye sees the scene from a slightly different angle. The brain fuses these into stereo depth. |
 | **Motion Parallax** | Near objects move faster across the visual field than far ones when the viewer moves. |
 
+| ![Binocular disparity geometry](https://upload.wikimedia.org/wikipedia/commons/2/25/En.hoofdrichting.v2.svg) |
+|:---:|
+> *Binocular disparity: the two eyes view the world from slightly offset positions, and the brain uses the angular difference to compute depth.*
+
 ### Psychological Depth Cues
 
 These are learned inference rules the brain applies to flat images: linear perspective, occlusion (near objects block far ones), shading and shadow, texture gradients, and prior knowledge about familiar object sizes. These are the only cues that conventional 2D displays provide — the same tricks a skilled painter uses.
@@ -45,6 +49,14 @@ The review classifies 3D display technologies into two broad families: **stereos
 
 Uses polarized, active-shutter, or anaglyph glasses to deliver a different image to each eye. The brain's stereo-fusion system then perceives depth. These are the most commercially mature 3D displays, but they suffer from the **accommodation-convergence conflict** (more on this below).
 
+| ![Anaglyph 3D glasses](https://upload.wikimedia.org/wikipedia/commons/e/e7/Anaglyph_glasses.png) |
+|:---:|
+> *Red-cyan anaglyph glasses: each lens filters a different color channel, delivering a separate image to each eye.*
+
+| ![Anaglyph 3D image](https://upload.wikimedia.org/wikipedia/commons/0/0a/Hammer_anaglyph_%2814656149338%29.jpg) |
+|:---:|
+> *A red-cyan anaglyph image — the stereo effect appears when viewed through colored glasses.*
+
 ### 2. Multiview Autostereoscopic (No Glasses)
 
 Sends a different image to each eye by directing light in different directions — no glasses needed. Approaches include:
@@ -55,13 +67,41 @@ Sends a different image to each eye by directing light in different directions �
 - **Projection-based** multi-projector rigs
 - **Eye-tracking** variants that follow the viewer's position
 
+| ![Parallax barrier cross-section](https://upload.wikimedia.org/wikipedia/commons/b/b1/ParallaxBarrierCrossSection.svg) |
+|:---:|
+> *Parallax barrier: a fine-pitch opaque mask placed in front of the display panel directs different pixel columns to the left and right eyes.*
+
+| ![Lenticular printing principle](https://upload.wikimedia.org/wikipedia/commons/f/f9/Lenticular_printing_principle.svg) |
+|:---:|
+> *Lenticular lens array: cylindrical micro-lenses focus each eye on a different interleaved column of pixels, achieving glasses-free stereo.*
+
+| ![Lenticular lens ray path animation](https://upload.wikimedia.org/wikipedia/commons/c/c8/Sq3d-angle-refraction.gif) |
+|:---:|
+> *Animation showing the ray path through a single lenticule and how the viewing angle determines which image the eye receives.*
+
 ### 3. Volumetric Displays
 
 Image points (voxels) exist at real physical locations in a volume, rather than on a flat surface. Static-screen designs trap light in a medium; swept-screen designs spin or oscillate a 2D display surface to paint out a volume over time. Both support natural viewing from any angle — but hidden-line removal becomes a fundamental challenge, and moving mechanical parts add reliability concerns.
 
+| ![Voxon VX1 volumetric display](https://upload.wikimedia.org/wikipedia/commons/8/89/VX1_DICOM.jpg) |
+|:---:|
+> *A Voxon VX1 swept-volume display rendering DICOM medical data — each voxel occupies a real point in 3D space.*
+
 ### 4. Digital Holographic Displays
 
 Holography reconstructs the full optical wavefront of a scene, reproducing every depth cue simultaneously. The eye's lens naturally accommodates to whatever depth it focuses on within the reconstructed scene. This is the theoretical ideal — and also the hardest to build (see below).
+
+| ![Hologram viewed from two angles](https://upload.wikimedia.org/wikipedia/commons/5/5f/Holomouse2.jpg) |
+|:---:|
+> *Two photographs of the same hologram taken from different viewpoints — the reconstructed image shifts with viewing angle, just like a real object.*
+
+| ![Hologram recording process](https://upload.wikimedia.org/wikipedia/commons/7/77/Holograph-record.svg) |
+|:---:|
+> *Hologram recording: a coherent laser beam is split into a reference beam and an object beam; their interference pattern is captured on film.*
+
+| ![Hologram reconstruction process](https://upload.wikimedia.org/wikipedia/commons/a/a0/Holography-reconstruct.svg) |
+|:---:|
+> *Hologram reconstruction: illuminating the recorded film with a reference beam diffracts light to recreate the original wavefront.*
 
 ---
 
@@ -72,6 +112,10 @@ One recurring theme in the paper is the *accommodation-convergence conflict* —
 The human visual system is calibrated so that convergence (where the eyes point) and accommodation (what distance the lens focuses at) are always coupled. You look at something, and your lens simultaneously focuses at that same distance.
 
 Stereoscopic displays break this coupling. The screen is at a fixed physical distance, so the lens must focus there — but the stereo image may simulate an object much closer or farther away, so the eyes converge at a different plane. For close-range viewing (within about 2 m), this mismatch produces visual fatigue and discomfort. It is a **fundamental limitation of the approach**, not an engineering imperfection to be optimized away.
+
+| ![Vergence-accommodation conflict diagram](https://upload.wikimedia.org/wikipedia/commons/b/b7/Vergence-Accommodation_Conflict_Diagram.png) |
+|:---:|
+> *The accommodation-convergence conflict: in a stereoscopic display the eyes converge on a virtual depth plane while the lens must focus at the screen's physical distance — a mismatch the visual system was never designed to handle.*
 
 Volumetric and holographic displays do not suffer from this because their images exist at real physical locations.
 
