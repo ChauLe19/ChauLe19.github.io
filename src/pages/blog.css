@@ -34,6 +34,8 @@
     margin: 0.5rem auto;
 }
 
+.blog-container p:has(img) { text-align: center; }
+
 .blog-container table {
     width: 100%;
     border-collapse: collapse;

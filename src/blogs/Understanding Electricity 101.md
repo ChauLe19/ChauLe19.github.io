@@ -12,7 +12,7 @@ Imagine you are a drop of water in the river flowing with thousands of others li
 
 |![Water Flow](/images/water_flow.jpg) | ![Electron Flow](/images/electron_flow.jpg) |
 |:----------:|:-------------:|
-| Water Flow  | Electron Flow |
+| *Water Flow*  | *Electron Flow* |
 
 ## Current (i)
 
@@ -22,9 +22,8 @@ Imagine you are a drop of water in the river flowing with thousands of others li
 
 Current describes how fast the electrons are moving. It's very similar to how fast the water (H2O molecules) is moving. 
 
-| ![Current](/images/current.jpg) |
-|:-------------:|
-| Guess how many electrons can pass through that finish line in 1 minute? |
+![Current](/images/current.jpg)
+*Guess how many electrons can pass through that finish line in 1 minute?*
 
 Well, these electrons are tiny, so we can't see them with our normal eyes. We can't count them electron by electron. Instead, we measure how much electrical charge has passed through. The electrical charge has the unit of Coulomb (symbol: C).
 
@@ -60,9 +59,8 @@ Think of a water pipe that has different pressure on the two ends. The force fro
 
 Similarly, voltage is the potential difference between two ends of the wire. The difference in potential pushes electrons through the wire to the lower potential. In batteries, the chemical reaction inside produces a higher potential at one end. (See [how batteries work?](https://www.explainthatstuff.com/batteries.html))
 
-| ![Voltage](/images/voltage.jpg) |
-|:-------------:|
-| Electrons repel each other that causes a higher potential at the area with higher density of electrons and move to the other side |
+![Voltage](/images/voltage.jpg)
+*Electrons repel each other that causes a higher potential at the area with higher density of electrons and move to the other side*
 
 We defined:
 > $$

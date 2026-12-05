@@ -18,18 +18,15 @@ When designing hash functions, we are generally faced with one of two situations
 > Thus, keys of 0-99 -> slot 0; keys 100-199 -> slot 1; etc.
 
 ## Mid-Square Method
-| ![Mid Square Method Hashing Example](/images/MidSquareHash.png) |
-| :---: |
+![Mid Square Method Hashing Example](/images/MidSquareHash.png)
 > Result = $r$ middle digits(The key squared)
 
 ## Simple Hash Function for Strings
-| ![Simple Hash Function for Strings Example](/images/SampleStringHash.png) |
-| :---: |
+![Simple Hash Function for Strings Example](/images/SampleStringHash.png)
 > Result = Sum of ASCII values of characters
 
 ## String Folding
-| ![String Folding Example](/images/StringFolding.png) |
-| :---: |
+![String Folding Example](/images/StringFolding.png)
 > Result = Mod(Sum(integers of 4 bytes chunk)) = (1633771871 ("aaaa") + 1650614882 ("bbbb")) % 100 = 3284386755 % 100 = 55
 >
 > Mod values are based on hash table size. In this case, size = 100
