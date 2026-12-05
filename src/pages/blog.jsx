@@ -22,8 +22,8 @@ class Blog extends Component {
         }
     }
     componentDidMount(){
-        const file = require(`../blogs/${this.props.params.id}.md`);
-        fetch(file)
+        import(`../blogs/${this.props.params.id}.md?url`)
+            .then(module => fetch(module.default))
             .then(resp => resp.text())
             .then(data => this.setState({text: data}))
             .catch(err => console.log(err))
