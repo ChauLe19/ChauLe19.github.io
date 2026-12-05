@@ -1,7 +1,5 @@
 # Understanding Electricity 101: The basics (Voltage, Current, Resistance, Power)
 
----
-
 Hi there,
 
 Let me guess, you are trying to get a sense of electricity? You come to the right place. This blog will give you the basics of understanding of electricity. What you need to do is simple, think of how fluid flows!

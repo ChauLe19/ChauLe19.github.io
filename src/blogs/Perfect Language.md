@@ -1,6 +1,4 @@
-Perfect Language (logical, consistent, and simple)
------------
-
+# Perfect Language (logical, consistent, and simple)
 
 1. Consistency in pronunciation (phoneticity)
 2. No gender

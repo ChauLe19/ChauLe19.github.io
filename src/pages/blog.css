@@ -6,38 +6,73 @@
     border-radius: 1rem;
 }
 
+/* Heading colors */
+.blog-container h1 {
+    color: #c084fc;
+    border-bottom: 2px solid rgba(192, 132, 252, 0.3);
+}
+
+.blog-container h2 {
+    color: #22d3ee;
+    border-bottom: 1px solid rgba(34, 211, 238, 0.2);
+}
+
+.blog-container h3 {
+    color: #fbbf24;
+}
+
+.blog-container h4 {
+    color: #f472b6;
+}
+
+/* Images — centered, rounded, proper sizing */
 .blog-container img {
     max-width: 100%;
-    max-height: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    display: block;
+    margin: 0.5rem auto;
 }
 
 .blog-container table {
-    /* not ideal since we want to be flexible and not always divided equally */
-    table-layout: fixed;
     width: 100%;
+    border-collapse: collapse;
+    margin: 0.5rem 0;
+}
+.blog-container td, .blog-container th {
+    text-align: center;
+    padding: 0.25rem;
+}
+.blog-container td img {
+    max-width: min(100%, 680px);
+    margin: 0 auto;
 }
 
 .blog-container hr {
     width: 100%;
-    color: inherit;
+    border-color: rgba(255, 255, 255, 0.2);
 }
 
 .blog-container blockquote {
-    border-color: white;
-    border-left-width: 0.5rem;
-    border-left-style: solid;
-    padding-left: 1rem;
+    border-left: 0.5rem solid #c084fc;
+    padding: 0.5rem 1rem;
     background-color: var(--secondaryColor);
+    border-radius: 0 0.5rem 0.5rem 0;
+    margin: 0.5rem 0;
+    font-style: italic;
 }
 
 .blog-container a {
-    color: yellow;
+    color: #22d3ee;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .blogs-container {
     font-size: 1.6rem;
     gap: 2rem;
 }
+
 @media screen and (max-width: 600px) {
     .blog-container {
         margin: 0;

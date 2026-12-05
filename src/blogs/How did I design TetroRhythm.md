@@ -1,7 +1,5 @@
 # How did I design TetroRhythm
 
----
-
 ## Background
 Before I rambled about how I made the game, we needed to talk about why and what motivated me to start this project in the first place. I was a competitive Tetris player and played a ton of Tetris. This game becomes a little dull for my liking and I want to spice up the game a little. At the same time, I also came across a quite interesting [Gameplay by Doremy](https://youtu.be/RJm-89wa7OM?si=94VcGgm8v3kKFUHB), in which he was playing Tetris 99 to the beat. It seems like a great concept as a game. I jumped into making this game, and everything started taking shape.
 

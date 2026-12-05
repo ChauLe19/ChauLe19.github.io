@@ -25,6 +25,11 @@
     margin: 0;
 }
 
+.blog-box .title {
+    color: #c084fc;
+    font-size: 1.2rem;
+}
+
 .blog-box .main img {
     object-fit: cover;
     aspect-ratio: 3/2;
@@ -32,6 +37,7 @@
     float: left;
     margin-right: 1rem;
     margin-bottom: 0.5rem;
+    border-radius: 0.5rem;
 }
 
 @media screen and (max-width: 600px) {

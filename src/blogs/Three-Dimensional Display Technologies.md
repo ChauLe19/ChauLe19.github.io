@@ -1,7 +1,5 @@
 # Three-Dimensional Display Technologies
 
----
-
 **Paper:** Geng, J. (2013). Three-dimensional display technologies. *Advances in Optics and Photonics*, 5(4), 456–535. [doi:10.1364/AOP.5.000456](https://doi.org/10.1364/AOP.5.000456) · PMC4269274
 
 ---
