@@ -1,5 +1,11 @@
 [
     {
+        "blog-title": "Three-Dimensional Display Technologies",
+        "description": "A summary of Jason Geng's 2013 survey of 3D display technologies — from stereoscopic glasses to holographic displays — covering depth cues, key trade-offs, and what still stands between us and a truly convincing 3D image.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rotating_earth_animated_transparent.gif/250px-Rotating_earth_animated_transparent.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+        "hidden": true
+    },
+    {
         "blog-title": "Egg",
         "description": "This is my planned topics I might write about.",
         "image": "https://cdn.britannica.com/94/151894-050-F72A5317/Brown-eggs.jpg",
