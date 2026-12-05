@@ -65,15 +65,20 @@ function App() {
             </div>
           </div>
         </header>
-        <Routes>
-          <Route exact path="/" element={<Intro />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/TextTransformer" element={<TextTransformer />} />
-          <Route path="/blogs" element={<Blogs />} />
-          <Route path="/blogs/:slug" element={<Blog />} />
-          <Route path='/404' element={<div className='page' id='intro'><FontAwesomeIcon icon={faTriangleExclamation} size="5x"/>Oops, page not found!</div>} />
-          <Route path='*' element={<Navigate replace to='/404' />} />
-        </Routes>
+        <div className="content-wrapper">
+          <Routes>
+            <Route exact path="/" element={<Intro />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route path="/TextTransformer" element={<TextTransformer />} />
+            <Route path="/blogs" element={<Blogs />} />
+            <Route path="/blogs/:slug" element={<Blog />} />
+            <Route path='/404' element={<div className='page' id='intro'><FontAwesomeIcon icon={faTriangleExclamation} size="5x"/>Oops, page not found!</div>} />
+            <Route path='*' element={<Navigate replace to='/404' />} />
+          </Routes>
+          <footer className="deploy-time" data-build-time={__BUILD_TIME__}>
+            Last updated: {new Date(__BUILD_TIME__).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}
+          </footer>
+        </div>
       </Fragment>
     </Router>
   );
