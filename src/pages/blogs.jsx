@@ -12,7 +12,7 @@ class Blogs extends Component {
                 <article className="blogs-container">
                     {
                         BlogsList.map((blog) => (
-                            (this.queryParameters.get("hidden") == "true" ? true : !blog.hidden) && <BlogBox name={blog["blog-title"]} description={blog.description} image={isExternal(blog.image) ? blog.image : `/blogs/${blog.image}`}/>
+                            (this.queryParameters.get("hidden") == "true" ? true : !blog.hidden) && <BlogBox name={blog["blog-title"]} slug={blog.slug} description={blog.description} image={isExternal(blog.image) ? blog.image : `/blogs/${blog.image}`}/>
                         ))
                     }
                 </article>

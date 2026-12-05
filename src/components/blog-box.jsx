@@ -7,7 +7,7 @@ import {
 class BlogBox extends Component {
     render() {
         return (
-            <Link to={`/blog/${this.props.name}`} className="blog-box">
+            <Link to={`/blogs/${this.props.slug}`} className="blog-box">
                 <div className="main">
                     <p className="content">
 

@@ -1,51 +1,60 @@
 [
     {
         "blog-title": "Three-Dimensional Display Technologies",
+        "slug": "three-dimensional-display-technologies",
         "description": "A summary of Jason Geng's 2013 survey of 3D display technologies — from stereoscopic glasses to holographic displays — covering depth cues, key trade-offs, and what still stands between us and a truly convincing 3D image.",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rotating_earth_animated_transparent.gif/250px-Rotating_earth_animated_transparent.gif?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
         "hidden": true
     },
     {
         "blog-title": "Egg",
+        "slug": "egg",
         "description": "This is my planned topics I might write about.",
         "image": "https://cdn.britannica.com/94/151894-050-F72A5317/Brown-eggs.jpg",
         "hidden": true
     },
     {
         "blog-title": "How did I design TetroRhythm",
+        "slug": "how-did-i-design-tetrorhythm",
         "description": "My design process of TetroRhythm",
         "image": "TetroRhythm.png"
     },
     {
         "blog-title": "Perfect Language",
+        "slug": "perfect-language",
         "description": "Just trying to imagine if a modern language was designed by linguists and engineers.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7KOcabTfqbXkhor5sulDAmf-KDZXY0WyRHtsDGCv0ig&s",
         "hidden": true
     },
     {
         "blog-title": "Design Patterns",
+        "slug": "design-patterns",
         "description": "Design patterns",
         "image": "https://media.geeksforgeeks.org/wp-content/uploads/20240415164422/behavioral-design-patterns-new.png",
         "hidden": true
     },
     {
         "blog-title": "Sorting",
+        "slug": "sorting",
         "description": "A collection of Sorting algorithms in gifs",
         "image": "https://playtolearnpreschool.us/wp-content/uploads/2015/09/Chick-Pea-Sorting-by-Color-1.jpg"
     },
     {
         "blog-title": "Hashing",
+        "slug": "hashing",
         "description": "Hashing study notes. Different hashing and probing techniques.",
         "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hash_table_3_1_1_0_1_0_0_SP.svg",
         "hidden": true
     },
     {
         "blog-title": "Understanding Electricity 101",
+        "slug": "understanding-electricity-101",
         "description": "Hi there, Let me guess, you are trying to get a sense of electricity? You come to the right place. This blog will give you the basics of understanding of electricity. What you need to do is simple, think of how fluid flows!",
         "image": "https://t3.ftcdn.net/jpg/05/39/69/34/360_F_539693486_jOWrzelNdYaEEvpQpGBRWTWXanoRUFgi.jpg"
     },
     {
         "blog-title": "Big-O Notation",
+        "slug": "big-o-notation",
         "description": "Big O, Big Omega, Big Theta",
         "image": "https://i.ytimg.com/vi/1tfdr1Iv6JA/maxresdefault.jpg",
         "hidden": true

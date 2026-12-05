@@ -6,9 +6,8 @@ import rehypeKatex from 'rehype-katex'
 import "./blog.css"
 
 import 'katex/dist/katex.min.css'
-import {
-  useParams
-} from "react-router-dom";
+import { useParams } from "react-router-dom";
+import BlogsList from "./blogs.json";
 
 function withParams(Component) {
     return props => <Component {...props} params={useParams()} />;
@@ -23,7 +22,9 @@ class Blog extends Component {
         }
     }
     componentDidMount(){
-        import(`../blogs/${this.props.params.id}.md?url`)
+        const blog = BlogsList.find(b => b.slug === this.props.params.slug);
+        const title = blog ? blog["blog-title"] : this.props.params.slug;
+        import(`../blogs/${title}.md?url`)
             .then(module => fetch(module.default))
             .then(resp => resp.text())
             .then(data => this.setState({text: data, loading: false}))
