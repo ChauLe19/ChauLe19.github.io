@@ -42,13 +42,13 @@ function App() {
           <input type="checkbox" id="checkbox_toggle" />
           <label htmlFor="checkbox_toggle" className="hamburger">&#9776;</label>
           <div id="menu" className='menu'>
-            <NavLink to="/" className="sidebar-item" activeClassName="active">
+            <NavLink to="/" className={({ isActive }) => `sidebar-item${isActive ? ' active' : ''}`}>
               Home
             </NavLink>
-            <NavLink to="/projects" className="sidebar-item" activeClassName="active">
+            <NavLink to="/projects" className={({ isActive }) => `sidebar-item${isActive ? ' active' : ''}`}>
               Projects
             </NavLink>
-            <NavLink to="/blogs" className="sidebar-item" activeClassName="active">
+            <NavLink to="/blogs" className={({ isActive }) => `sidebar-item${isActive ? ' active' : ''}`}>
               Blogs
             </NavLink>
           </div>
