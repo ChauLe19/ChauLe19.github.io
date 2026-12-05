@@ -1,6 +1,5 @@
 import React from "react";
 import Particles from "react-particles";
-import { Engine } from "tsparticles-engine";
 import { loadStarsPreset } from "tsparticles-preset-stars";
 
 export class ParticlesContainer extends React.PureComponent{

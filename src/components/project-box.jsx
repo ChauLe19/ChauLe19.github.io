@@ -2,6 +2,8 @@ import "./project-box.css"
 import {
     Link
 } from "react-router-dom";
+
+const assetImages = import.meta.glob('../assets/**/*', { eager: true, query: '?url', import: 'default' });
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub, faLinkedin, faYoutube } from '@fortawesome/free-brands-svg-icons'
 import { Component, Fragment } from "react"
@@ -44,7 +46,7 @@ class Projects extends Component {
                     </b>
                     <div>
                         <img className="image"
-                            src={isExternal(this.props.image) ? this.props.image : require(`../assets/${this.props.image}`)} alt={`${this.props.name}`} />
+                            src={isExternal(this.props.image) ? this.props.image : assetImages[`../assets/${this.props.image}`]} alt={`${this.props.name}`} />
                     </div>
                     <span className="description">
                         {this.props.description}
