@@ -18,18 +18,30 @@ class Blog extends Component {
     constructor(props) {
         super(props);
         this.state = {
-            text: ''
+            text: '',
+            loading: true
         }
     }
     componentDidMount(){
         import(`../blogs/${this.props.params.id}.md?url`)
             .then(module => fetch(module.default))
             .then(resp => resp.text())
-            .then(data => this.setState({text: data}))
-            .catch(err => console.log(err))
+            .then(data => this.setState({text: data, loading: false}))
+            .catch(err => { console.log(err); this.setState({loading: false}); })
     }
 
     render() {
+        if (this.state.loading) {
+            return (
+                <div className="page blog-container blog-skeleton">
+                    <div className="skeleton-line wide" />
+                    <div className="skeleton-line medium" />
+                    <div className="skeleton-line" />
+                    <div className="skeleton-line" />
+                    <div className="skeleton-line short" />
+                </div>
+            )
+        }
         return (
             <div className="page blog-container">
                 <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>{this.state.text}</ReactMarkdown>
