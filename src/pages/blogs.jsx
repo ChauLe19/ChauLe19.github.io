@@ -2,7 +2,6 @@ import { Component } from "react"
 import BlogBox from "../components/blog-box";
 import BlogsList from "./blogs.json";
 
-const blogImages = import.meta.glob('../blogs/**/*', { eager: true, query: '?url', import: 'default' });
 
 class Blogs extends Component {
     queryParameters = new URLSearchParams(window.location.search)
@@ -13,7 +12,7 @@ class Blogs extends Component {
                 <article className="blogs-container">
                     {
                         BlogsList.map((blog) => (
-                            (this.queryParameters.get("hidden") == "true" ? true : !blog.hidden) && <BlogBox name={blog["blog-title"]} description={blog.description} image={isExternal(blog.image) ? blog.image : blogImages[`../blogs/${blog.image}`]}/>
+                            (this.queryParameters.get("hidden") == "true" ? true : !blog.hidden) && <BlogBox name={blog["blog-title"]} description={blog.description} image={isExternal(blog.image) ? blog.image : `/blogs/${blog.image}`}/>
                         ))
                     }
                 </article>
