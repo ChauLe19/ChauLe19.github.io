@@ -32,6 +32,7 @@
     border-radius: 0.5rem;
     display: block;
     margin: 0.5rem auto;
+    background-color: white;
 }
 
 .blog-container p:has(img) { text-align: center; }
