@@ -1,5 +1,8 @@
 # ChauLe19.github.io
 
+[![Deploy](https://github.com/ChauLe19/ChauLe19.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/ChauLe19/ChauLe19.github.io/actions/workflows/deploy.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fchaule19.github.io)](https://chaule19.github.io)
+
 My personal portfolio site, built with React and Vite and deployed to GitHub Pages.
 
 **Live site:** https://chaule19.github.io
