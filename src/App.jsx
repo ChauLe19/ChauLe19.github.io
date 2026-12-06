@@ -13,7 +13,7 @@ import {
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
 import Projects from "./pages/projects"
-import { faTriangleExclamation } from '@fortawesome/free-solid-svg-icons';
+import { faTriangleExclamation, faBars, faXmark } from '@fortawesome/free-solid-svg-icons';
 import TextTransformer from './pages/TextTransformer';
 import Blog from './pages/blog';
 import Blogs from './pages/blogs';
@@ -40,7 +40,10 @@ function App() {
 
           <div className="flex-spacing"></div>
           <input type="checkbox" id="checkbox_toggle" />
-          <label htmlFor="checkbox_toggle" className="hamburger">&#9776;</label>
+          <label htmlFor="checkbox_toggle" className="hamburger">
+            <FontAwesomeIcon icon={faBars} className="icon-open" />
+            <FontAwesomeIcon icon={faXmark} className="icon-close" />
+          </label>
           <div id="menu" className='menu'>
             <NavLink to="/" className={({ isActive }) => `sidebar-item${isActive ? ' active' : ''}`}>
               Home

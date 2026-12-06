@@ -13,6 +13,17 @@
   font-size: 1.3rem;
 }
 
+@keyframes menuSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @keyframes slideUpAnimation{
   0% {
       transform: translateY(100%);
@@ -148,7 +159,6 @@ input[type=checkbox] {
 
 .hamburger {
   display: none;
-  font-size: 24px;
   user-select: none;
 }
 
@@ -187,7 +197,10 @@ input[type=checkbox] {
     flex-wrap: wrap;
     flex-direction: row;
     background-color: var(--primaryColor);
+    backdrop-filter: blur(12px);
     border-radius: 0.5rem;
+    box-shadow: 0 4px 20px rgba(var(--shadowRgb), 0.5);
+    border-bottom: 1px solid rgba(var(--textColorRgb), 0.1);
     position: fixed;
     top: 8px;
     left: 8px;
@@ -208,20 +221,59 @@ input[type=checkbox] {
     z-index: 100;
     border-radius: 0 0 0.5rem 0.5rem;
     background-color: var(--primaryColor);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 32px rgba(var(--shadowRgb), 0.5);
+    border-top: 1px solid rgba(var(--textColorRgb), 0.12);
+    animation: menuSlideDown 0.18s ease-out;
   }
 
   .hamburger {
-    display: block;
+    display: grid;
     padding: 1rem;
     order: 2;
+    cursor: pointer;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    place-items: center;
+  }
+
+  .hamburger svg {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  input[type=checkbox] ~ .hamburger .icon-close {
+    visibility: hidden;
+  }
+
+  input[type=checkbox]:checked ~ .hamburger .icon-open {
+    visibility: hidden;
+  }
+
+  input[type=checkbox]:checked ~ .hamburger .icon-close {
+    visibility: visible;
   }
 
   .flex-spacing {
     display: flex;
   }
 
-  .menu a {
-    background-color: var(--primaryColor);
+  .menu a:hover.sidebar-item {
+    background-color: rgba(var(--textColorRgb), 0.1);
+    opacity: 1;
+  }
+
+  .menu a.active.sidebar-item {
+    background-color: rgba(var(--textColorRgb), 0.15);
+  }
+
+  body:has(#checkbox_toggle:checked)::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(var(--shadowRgb), 0.4);
+    z-index: 999;
+    pointer-events: none;
   }
 
 }
