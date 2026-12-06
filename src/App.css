@@ -196,11 +196,12 @@ input[type=checkbox] {
     justify-content: space-between;
     flex-wrap: wrap;
     flex-direction: row;
-    background-color: var(--primaryColor);
-    backdrop-filter: blur(12px);
-    border-radius: 0.5rem;
-    box-shadow: 0 4px 20px rgba(var(--shadowRgb), 0.5);
-    border-bottom: 1px solid rgba(var(--textColorRgb), 0.1);
+    background-color: rgb(55, 15, 100);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.65), 0 0 24px rgba(120, 50, 200, 0.3);
+    border: 1px solid rgba(var(--textColorRgb), 0.18);
     position: fixed;
     top: 8px;
     left: 8px;
@@ -219,10 +220,11 @@ input[type=checkbox] {
     left: 0;
     right: 0;
     z-index: 100;
-    border-radius: 0 0 0.5rem 0.5rem;
-    background-color: var(--primaryColor);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 12px 32px rgba(var(--shadowRgb), 0.5);
+    border-radius: 0 0 0.75rem 0.75rem;
+    background-color: rgb(45, 10, 85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 4px 16px rgba(120, 50, 200, 0.25);
     border-top: 1px solid rgba(var(--textColorRgb), 0.12);
     animation: menuSlideDown 0.18s ease-out;
   }
@@ -258,6 +260,14 @@ input[type=checkbox] {
     display: flex;
   }
 
+  .menu a.sidebar-item {
+    border-radius: 0;
+  }
+
+  .menu a.sidebar-item:last-child {
+    border-radius: 0 0 0.75rem 0.75rem;
+  }
+
   .menu a:hover.sidebar-item {
     background-color: rgba(var(--textColorRgb), 0.1);
     opacity: 1;
@@ -265,6 +275,10 @@ input[type=checkbox] {
 
   .menu a.active.sidebar-item {
     background-color: rgba(var(--textColorRgb), 0.15);
+  }
+
+  .app-header:has(#checkbox_toggle:checked) {
+    border-radius: 0.75rem 0.75rem 0 0;
   }
 
   body:has(#checkbox_toggle:checked)::before {
