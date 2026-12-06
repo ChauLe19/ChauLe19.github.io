@@ -42,11 +42,11 @@ html {
 
 a {
   text-decoration: none;
-  color: #FFFFFF
+  color: var(--textColor);
 }
 
 button {
-  background-color: #FFFFFF;
+  background-color: var(--textColor);
   color: var(--secondaryColor);
   border: none;
   padding: 1rem;
@@ -55,7 +55,7 @@ button {
 }
 
 button:hover {
-  background-color: #f5eefd;
+  background-color: var(--primaryColorLight);
   cursor: pointer;
 }
   

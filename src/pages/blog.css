@@ -54,7 +54,7 @@
 
 .blog-container hr {
     width: 100%;
-    border-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(var(--textColorRgb), 0.2);
 }
 
 .blog-container blockquote {
@@ -83,7 +83,7 @@
     height: 1.1rem;
     border-radius: 0.4rem;
     width: 100%;
-    background: linear-gradient(90deg, var(--secondaryColor) 25%, rgba(255,255,255,0.08) 50%, var(--secondaryColor) 75%);
+    background: linear-gradient(90deg, var(--secondaryColor) 25%, rgba(var(--textColorRgb), 0.08) 50%, var(--secondaryColor) 75%);
     background-size: 200% 100%;
     animation: shimmer 1.4s infinite;
 }

@@ -29,8 +29,8 @@
     border-bottom-right-radius: 0rem;
     /* Determine appearance of line counter */
     background-color: var(--primaryColor);
-    border: solid #ffffff;
-    color: #ffffff;
+    border: solid var(--textColor);
+    color: var(--textColor);
 }
 
 .codeEditor {
@@ -39,6 +39,6 @@
     white-space: pre-wrap;
     /* Determine appearance of code editor */
     background-color: var(--primaryColor);
-    border: solid #ffffff;
-    color: #ffffff;
+    border: solid var(--textColor);
+    color: var(--textColor);
 }
