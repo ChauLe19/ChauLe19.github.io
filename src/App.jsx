@@ -8,7 +8,9 @@ import {
   NavLink
 } from "react-router-dom";
 import {
-  Fragment
+  Fragment,
+  useEffect,
+  useRef
 } from "react"
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
@@ -30,10 +32,23 @@ function Intro() {
 }
 
 function App() {
+  const headerRef = useRef(null);
+
+  useEffect(() => {
+    const closeMenuOnOutsideClick = (e) => {
+      const checkbox = document.getElementById('checkbox_toggle');
+      if (checkbox?.checked && !headerRef.current?.contains(e.target)) {
+        checkbox.checked = false;
+      }
+    };
+    document.addEventListener('click', closeMenuOnOutsideClick);
+    return () => document.removeEventListener('click', closeMenuOnOutsideClick);
+  }, []);
+
   return (
     <Router basename='/'>
       <Fragment>
-        <header className="app-header">
+        <header className="app-header" ref={headerRef}>
           <div className="header-title">
             Chau Le
           </div>

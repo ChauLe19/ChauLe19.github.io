@@ -287,7 +287,7 @@ input[type=checkbox] {
     inset: 0;
     background: rgba(var(--shadowRgb), 0.4);
     z-index: 999;
-    pointer-events: none;
+    pointer-events: all;
   }
 
 }
